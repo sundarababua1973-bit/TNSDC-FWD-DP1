@@ -1,0 +1,63 @@
+/* style.css */
+
+body {
+
+  font-family: 'Arial', sans-serif;
+
+  background-color: #f9f9f9;
+
+  margin: 0;
+
+  padding: 0;
+
+  text-align: center;
+
+}
+
+.profile-container {
+
+  max-width: 600px;
+
+  margin: 80px auto;
+
+  background-color: #ffffff;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+}
+
+h1 {
+
+  color: #333;
+
+}
+
+.links a {
+
+  display: inline-block;
+
+  margin: 10px;
+
+  padding: 12px 24px;
+
+  background-color: #0077b6;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 6px;
+
+  transition: background-color 0.3s ease;
+
+}
+
+.links a:hover {
+
+  background-color: #023e8a;
+
+}
